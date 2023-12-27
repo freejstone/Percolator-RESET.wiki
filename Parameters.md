@@ -1,6 +1,6 @@
 Percolator RESET supports the following input parameters:
 
-### General parameters:
+### General parameters
 * `--FDR_threshold <float>`: The FDR threshold. Default = 0.01.
 * `--seed <int>`: Random seed. Default = int(datetime.now().timestamp()).
 * `--remove <str>`: A comma-separated list of features to remove prior to SVM trainings. Default = 'enzInt'.
@@ -12,12 +12,12 @@ Percolator RESET supports the following input parameters:
 * `--score <str>`: A comma-separated list of calibrated scores that need averaging for the two-decoy database version of RESET (the same target PSM may have different scores depending on the decoy database used). Default = ''.
 * `--dynamic_competition <T/F>`: A boolean determining whether dynamic competition is first required. If not, it is assumed that the competition has been completed externally. If False, only a single search file in pin format is required. Default = T.
 
-### Percolator/SVM training:
+### Percolator/SVM training
 * `--folds <int>`: The number of folds for determining the class weights via cross validation. Default = 3.
 * `--total_iter <int>`: The number of SVM training iterations. Default = 5.
 * `--train_FDR_threshold <float>`: The FDR threshold used to define positive training set. Default = 0.01.
 
-### Input/Output:
+### Input/Output
 * `--output_dir <str>`: The path to the output directory. Default = '.'
 * `--report_decoys <T/F>`: A boolean indicating whether you would like the estimating decoys to be printed as well. Default = T.
 * `--file_root <str>`: The name of the file root when outputting results. Default = 'FDR_percolator'.
